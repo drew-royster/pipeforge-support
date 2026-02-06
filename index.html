@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PipeForge - Professional Pipe Calculator for iOS</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+      background: #0F1114;
+      color: #E8E8E8;
+      line-height: 1.6;
+    }
+
+    a { color: #F5A623; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding: 48px 0 32px;
+      text-align: center;
+      border-bottom: 1px solid rgba(245, 166, 35, 0.15);
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 24px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      color: #9A9DA3;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #F5A623;
+      color: #0F1114;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 8px 20px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 0;
+      border-bottom: 1px solid rgba(245, 166, 35, 0.1);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #F5A623;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.9rem;
+    }
+
+    p {
+      color: #C0C2C8;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      padding: 8px 0;
+      color: #C0C2C8;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 16px;
+      width: 6px;
+      height: 6px;
+      background: #F5A623;
+      border-radius: 50%;
+    }
+
+    /* Feature grid */
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 480px) {
+      .features { grid-template-columns: 1fr; }
+    }
+
+    .feature-card {
+      background: rgba(245, 166, 35, 0.06);
+      border: 1px solid rgba(245, 166, 35, 0.12);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .feature-card strong {
+      display: block;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .feature-card span {
+      color: #9A9DA3;
+      font-size: 0.85rem;
+    }
+
+    /* Support section */
+    .support-box {
+      background: rgba(79, 142, 186, 0.08);
+      border: 1px solid rgba(79, 142, 186, 0.2);
+      border-radius: 10px;
+      padding: 24px;
+      margin-top: 12px;
+    }
+
+    .support-box p {
+      color: #C0C2C8;
+      margin-bottom: 8px;
+    }
+
+    .support-box a {
+      color: #4F8EBA;
+    }
+
+    /* Footer */
+    footer {
+      padding: 32px 0;
+      text-align: center;
+      color: #5A5D63;
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: #9A9DA3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="logo.png" alt="PipeForge logo" class="logo">
+      <h1>PipeForge</h1>
+      <p class="tagline">Professional pipe calculator built for the field.</p>
+      <span class="badge">Free on the App Store</span>
+    </header>
+
+    <section>
+      <h2>What Is PipeForge?</h2>
+      <p>
+        PipeForge is a fast, offline pipe calculator designed for pipefitters, plumbers, and
+        mechanical contractors. Big touch targets for gloved hands, instant results, zero
+        internet required.
+      </p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature-card">
+          <strong>Simple &amp; Rolling Offsets</strong>
+          <span>Travel, run, and set calculations with common fitting angles.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Cutback Calculator</strong>
+          <span>Take-out tables for butt-weld, socket-weld, and threaded fittings.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Bolt Charts</strong>
+          <span>Flange bolt counts, sizes, and torque sequences up to Class 2500.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Pipe Data Reference</strong>
+          <span>OD, wall thickness, weight, and schedules for carbon, stainless, HDPE, and copper.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Fishmouth Calculator</strong>
+          <span>Saddle cut templates for branch connections.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Fraction Calculator</strong>
+          <span>Add, subtract, multiply, and divide fractions and mixed numbers.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Unit Converter</strong>
+          <span>Length, pressure, temperature, flow, weight, and pipe-specific conversions.</span>
+        </div>
+        <div class="feature-card">
+          <strong>Saved Tapes</strong>
+          <span>Save and recall calculations grouped by job.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>Support</h2>
+      <div class="support-box">
+        <p>
+          Having trouble with PipeForge? Found a bug? Have a feature request?
+          We'd love to hear from you.
+        </p>
+        <p>
+          Email us at <a href="mailto:pipeforgehelp@gmail.com">pipeforgehelp@gmail.com</a>
+        </p>
+        <p>
+          We typically respond within 24&ndash;48 hours.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>Does PipeForge require an internet connection?</strong><br>
+          No. All calculators, data tables, and references work completely offline.</li>
+        <li><strong>Do I need to create an account?</strong><br>
+          No. PipeForge has no accounts, no logins, and no subscriptions.</li>
+        <li><strong>How do I restore my "Remove Ads" purchase on a new device?</strong><br>
+          Open PipeForge, go to Preferences, and tap "Restore Purchases." Your purchase is tied to your Apple ID and transfers automatically.</li>
+        <li><strong>What pipe standards does PipeForge use?</strong><br>
+          Fitting take-outs follow ASME B16.9 and B16.11. Pipe dimensions follow ASME B36.10M and B36.19M. Bolt data follows ASME B16.5 and B16.47. See the in-app Field Guide for full citations.</li>
+        <li><strong>Is my data shared with anyone?</strong><br>
+          No personal data is collected or shared. See our <a href="privacy-policy.html">Privacy Policy</a> for details.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </p>
+      <p>&copy; 2026 PipeForge. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
